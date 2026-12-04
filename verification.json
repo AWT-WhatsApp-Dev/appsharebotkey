@@ -3220,5 +3220,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-B68B-U24J-6Y4J": {
+    "telegram_username": "floomeerberetta",
+    "purchase_date": 1796415801697,
+    "expire_date": 1827951801697,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
