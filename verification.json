@@ -3175,5 +3175,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-X8W8-MP43-7C9E": {
+    "telegram_username": "",
+    "purchase_date": 1796388448491,
+    "expire_date": 1827924448491,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
