@@ -3211,5 +3211,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-RQJY-WD3E-KE2D": {
+    "telegram_username": "Vova77B",
+    "purchase_date": 1796414982622,
+    "expire_date": 1827950982622,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
