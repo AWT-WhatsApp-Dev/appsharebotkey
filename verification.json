@@ -3184,5 +3184,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-VH39-8TNR-98KZ": {
+    "telegram_username": "lekontseva_e_a",
+    "purchase_date": 1796405140575,
+    "expire_date": 1827941140575,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
