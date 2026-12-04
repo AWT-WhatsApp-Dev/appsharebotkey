@@ -3238,5 +3238,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-VRQR-SXW6-GRUJ": {
+    "telegram_username": "",
+    "purchase_date": 1796421210698,
+    "expire_date": 1827957210698,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
