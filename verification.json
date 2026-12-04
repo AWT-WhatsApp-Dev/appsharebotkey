@@ -3247,5 +3247,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-62XG-B4SL-C7WH": {
+    "telegram_username": "WWWORNI",
+    "purchase_date": 1796421564586,
+    "expire_date": 1827957564586,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
