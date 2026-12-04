@@ -3202,5 +3202,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-BX96-WGQK-4VKJ": {
+    "telegram_username": "tayblesgnift",
+    "purchase_date": 1796411605544,
+    "expire_date": 1827947605544,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
