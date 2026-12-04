@@ -3265,5 +3265,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-HRJB-QC5T-4EGH": {
+    "telegram_username": "Shipaqq",
+    "purchase_date": 1796425119993,
+    "expire_date": 1827961119993,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
