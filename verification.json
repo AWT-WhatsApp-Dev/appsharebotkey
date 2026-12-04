@@ -3229,5 +3229,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-CKFW-MRHB-4J9P": {
+    "telegram_username": "Pranicheck",
+    "purchase_date": 1796419539899,
+    "expire_date": 1827955539899,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
