@@ -3337,5 +3337,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-2ZRX-LVHU-JM4B": {
+    "telegram_username": "yana_yana65",
+    "purchase_date": 1796482346751,
+    "expire_date": 1828018346751,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
