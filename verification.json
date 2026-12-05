@@ -3292,5 +3292,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-WQLV-AF53-W3AL": {
+    "telegram_username": "prosto_aap",
+    "purchase_date": 1796438290084,
+    "expire_date": 1827974290084,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
