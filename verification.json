@@ -3355,5 +3355,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-4LMB-6ULY-FUVT": {
+    "telegram_username": "SoVv_19",
+    "purchase_date": 1796492020041,
+    "expire_date": 1828028020041,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
