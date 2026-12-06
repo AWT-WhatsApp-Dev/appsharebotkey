@@ -3373,5 +3373,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-5K4U-4JFA-V7BR": {
+    "telegram_username": "Fread214",
+    "purchase_date": 1796519081849,
+    "expire_date": 1828055081849,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
