@@ -3436,5 +3436,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-XENP-RP56-RUUY": {
+    "telegram_username": "Leha1123",
+    "purchase_date": 1796676992590,
+    "expire_date": 1828212992590,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
