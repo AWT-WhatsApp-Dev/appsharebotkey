@@ -3418,5 +3418,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-T8RX-FJNJ-9YG2": {
+    "telegram_username": "milanakasieva",
+    "purchase_date": 1796649219175,
+    "expire_date": 1828185219175,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
