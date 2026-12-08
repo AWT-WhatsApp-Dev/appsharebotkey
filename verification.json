@@ -3445,5 +3445,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-2L2R-EHBM-EZ5E": {
+    "telegram_username": "zayka245",
+    "purchase_date": 1796734695213,
+    "expire_date": 1828270695213,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
