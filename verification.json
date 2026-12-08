@@ -3463,5 +3463,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-33AJ-GGBK-TDKD": {
+    "telegram_username": "m_nikitaaaa",
+    "purchase_date": 1796751507930,
+    "expire_date": 1828287507930,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
