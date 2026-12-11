@@ -3499,5 +3499,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-MD8S-FSKK-7KEK": {
+    "telegram_username": "Slon707070",
+    "purchase_date": 1797023001520,
+    "expire_date": 1828559001520,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
