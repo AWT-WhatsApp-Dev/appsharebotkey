@@ -3481,5 +3481,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-RSSF-YK6A-N6W3": {
+    "telegram_username": "PadreXl",
+    "purchase_date": 1796965249873,
+    "expire_date": 1828501249873,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
