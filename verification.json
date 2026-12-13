@@ -3508,5 +3508,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-9ZM9-2AXR-J4P9": {
+    "telegram_username": "pakhomova_yuv",
+    "purchase_date": 1797191158979,
+    "expire_date": 1828727158979,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
