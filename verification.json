@@ -3526,5 +3526,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-5E9T-FVKZ-QAJW": {
+    "telegram_username": "AvroxxxY",
+    "purchase_date": 1797256244068,
+    "expire_date": 1828792244068,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
