@@ -3580,5 +3580,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-HD53-D7W5-TJGH": {
+    "telegram_username": "",
+    "purchase_date": 1797406575350,
+    "expire_date": 1828942575350,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
