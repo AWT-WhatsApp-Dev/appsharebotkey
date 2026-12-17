@@ -3607,5 +3607,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-K3SZ-4N39-6Y8V": {
+    "telegram_username": "Smirnova_9977",
+    "purchase_date": 1797516800103,
+    "expire_date": 1829052800103,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
