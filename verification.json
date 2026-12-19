@@ -3625,5 +3625,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-6Z7N-EJEP-3DCY": {
+    "telegram_username": "Nekit_0805",
+    "purchase_date": 1797679005121,
+    "expire_date": 1829215005121,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
