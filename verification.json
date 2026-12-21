@@ -3634,5 +3634,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-3T2S-BJNE-Y2JS": {
+    "telegram_username": "",
+    "purchase_date": 1797828299315,
+    "expire_date": 1829364299315,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
