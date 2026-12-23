@@ -3661,5 +3661,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-APBE-FL69-TM7C": {
+    "telegram_username": "Secretkaggg",
+    "purchase_date": 1798008361140,
+    "expire_date": 1829544361140,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
