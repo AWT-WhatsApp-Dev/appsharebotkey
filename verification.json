@@ -3679,5 +3679,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-ZXUG-QKBT-L3D2": {
+    "telegram_username": "",
+    "purchase_date": 1798232076685,
+    "expire_date": 1829768076685,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
