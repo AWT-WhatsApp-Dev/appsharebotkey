@@ -3724,5 +3724,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-89LN-ZXPH-8KDA": {
+    "telegram_username": "",
+    "purchase_date": 1798312904091,
+    "expire_date": 1829848904091,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
