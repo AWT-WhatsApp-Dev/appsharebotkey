@@ -3742,5 +3742,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-3EKX-PLNY-7HKX": {
+    "telegram_username": "Alyante",
+    "purchase_date": 1798418869827,
+    "expire_date": 1829954869827,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
