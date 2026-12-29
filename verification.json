@@ -3751,5 +3751,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-TRYU-JMXR-M6A3": {
+    "telegram_username": "Rutdenis",
+    "purchase_date": 1798524022183,
+    "expire_date": 1830060022183,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
