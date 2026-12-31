@@ -3760,5 +3760,14 @@
     "device_limit": 1,
     "used_devices": [],
     "active": true
+  },
+  "AWT-VCJK-FTA5-VXDQ": {
+    "telegram_username": "gromokleek",
+    "purchase_date": 1798740509913,
+    "expire_date": 1830276509913,
+    "one_device_only": true,
+    "device_limit": 1,
+    "used_devices": [],
+    "active": true
   }
 }
